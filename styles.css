@@ -213,6 +213,8 @@ section{padding-block:clamp(56px,8vw,96px)}
 .assure{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600}
 .assure li::before{content:"✓ ";color:#7fe0a0;font-weight:800}
 .slot .pp{font-size:14px;font-weight:700;color:var(--navy);margin-top:-8px}
+.slot .wkend{font-size:15px;font-weight:700;color:var(--ink);margin-top:-8px}
+.slot .wkend b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--red);margin-left:4px}
 .included{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px}
 .included h3{font-size:30px;color:var(--navy);grid-column:1/-1;margin-bottom:-8px}
 .included ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-weight:600}
